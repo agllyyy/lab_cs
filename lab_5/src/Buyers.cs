@@ -15,7 +15,6 @@
 
     }
 
-    // проверку в свойствах не забудь 
     public int Id
     {
         get { return _id; }

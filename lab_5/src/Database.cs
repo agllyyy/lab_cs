@@ -73,6 +73,7 @@ internal class Database
             DataTable buyersTable = result.Tables["Покупатели"];
             for (int i = 1; i < buyersTable.Rows.Count; i++)
             {
+                // объявлять заранее !!!!!!!!!!!!!!!!
                 DataRow row = buyersTable.Rows[i];
                 _buyers.Add(new Buyers(
                     Convert.ToInt32(row[0]),
@@ -157,11 +158,12 @@ internal class Database
         }
     }
 
+
     // 3. Удаление элементов (по ключу).
     public bool DeleteAnimal(int id)
     {
-        Animals animal = _animals.FirstOrDefault(
-            a => a.Id == id);
+        Animals animal = 
+            _animals.FirstOrDefault(a => a.Id == id);
         if (animal == null)
         {
             Console.WriteLine(
@@ -321,7 +323,7 @@ internal class Database
 
     // 5. Реализация 4 запросов
 
-    // Определить общее количество черепах
+    // Найти список черепах
     // породы «Боксерская», представленных в базе данных
     public List<Animals> Query1()
     {

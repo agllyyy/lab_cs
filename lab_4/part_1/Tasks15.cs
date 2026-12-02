@@ -1,7 +1,6 @@
 ﻿internal static class Tasks15
 {
 
-    // должно возвращать список + должны быть не int  в списка а любые кроч переделать!!!!!!!!
     public static List<T> ReplaceList<T>(
     List<T> L, List<T> L1, List<T> L2)
     {
@@ -42,7 +41,7 @@
     }
 
 
-    //
+    // вспомогат.
     public static List<T> ReadList<T>(
      int count, Func<string, T> readElement)
     {
@@ -64,7 +63,7 @@
         return newList;
     }
 
-    //
+    // вспомогат.
     public static LinkedList<T> ReadLinkedList<T>(
     Func<string, T> readElement)
     {
@@ -84,7 +83,7 @@
     }
 
 
-
+    // 2
     public static void SortLinkedList<T>(LinkedList<T> list)
     {
         if (list == null || list.Count < 2) return;
@@ -123,7 +122,7 @@
 
 
 
-
+    // 3
     public static void StudentGame(
         HashSet<string> allGames, List<HashSet<string>> group)
     {
@@ -154,7 +153,7 @@
     }
 
 
-    //
+    // вспомогат.
     public static string ReadTextFile(string filePath)
     {
         StreamReader reader = null;
@@ -194,7 +193,7 @@
             }
         }
     }
-    //
+    // вспомогат.
     private static string[] ExtractWords(string rawText)
     {
         char[] separators = { ' ', ',', '.', '!', '?', '-',
@@ -212,7 +211,7 @@
         return words;
     }
 
-
+    // 4
     public static void PrintLetters(string text)
     {
         HashSet<char> consonants = new HashSet<char>()
@@ -246,7 +245,7 @@
         Console.WriteLine();
     }
 
-    //
+    // вспомогат.
     public static void CreateTestFile(string filePath)
     {
         StreamWriter writer = null;
@@ -279,7 +278,7 @@
         }
     }
 
-
+    // 5
     public static void PrintWinners(string text)
     {
         if (text == null) return;
