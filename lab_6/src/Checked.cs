@@ -135,6 +135,51 @@ internal static class Checked
         Console.Write(prompt);
         return Console.ReadLine();
     }
+
+
+
+    /// <summary>
+    /// Считывает целое число, отличное от нуля.
+    /// </summary>
+    /// <param name="prompt">Текст приглашения ко вводу.</param>
+    /// <returns>Целое число, не равное нулю.</returns>
+    public static int ReadNotZeroInt(string prompt)
+    {
+        while (true)
+        {
+            int x = ReadInt(prompt);
+            if (x != 0)
+            {
+                return x;
+            }
+            Console.WriteLine(
+                "Ошибка! Число не может быть равно нулю.");
+        }
+    }
+
+    /// <summary>
+    /// Считывает целое число в заданном диапазоне.
+    /// </summary>
+    /// <param name="prompt">Приглашение ко вводу.</param>
+    /// <param name="min">Нижняя граница.</param>
+    /// <param name="max">Верхняя граница.</param>
+    /// <returns>Число в диапазоне.</returns>
+    public static int ReadIntInRange
+        (string prompt, int min, int max)
+    {
+        int value = 0;
+
+        while (true)
+        {
+            value = ReadInt(prompt);
+            if (value >= min && value <= max)
+            {
+                return value;
+            }
+
+            Console.WriteLine(
+                $"Введите число от {min} до {max}.");
+        }
+    }
+
 }
-
-
